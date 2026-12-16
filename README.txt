@@ -1,0 +1,4 @@
+STATIC PORTFOLIO STARTER
+Open index.html locally to preview. Edit the HTML comments to add your own content. This is an AI-assisted independent portfolio scaffold, not an assignment answer.
+Keep original source files private until reviewed for client confidentiality, credentials, personal information and proprietary content. Only copy approved documents into documents/ and approved screenshots into images/. Add ordinary HTML links and image elements to index.html. No files are automatically published.
+Replit: create a blank HTML/CSS/JS project (or import these files into a static project), upload index.html and styles.css at the project root, and preview. When ready, choose static publishing if available, verify the price and terms shown in your account, and publish. Alternatively use GitHub Pages with index.html at the publishing root. Test the resulting public URL in a private browser window. No public URL is created by this archive.
